@@ -516,11 +516,11 @@
         <p><strong>Cartucho DI:</strong></p>        
         <p><strong>Peso sin muestra:</strong> 2.7859g</p>
         <p><strong>Peso con muestra:</strong> 2.6212g</p>
-        <p><strong>Tratamiento:</strong> g</p>
+        <p><strong>Tratamiento:</strong> 4.5639g</p>
         <p><strong>Caja DL:</strong></p>
         <p><strong>Peso sin muestra:</strong> 2.8729g</p>
         <p><strong>Peso con muestra:</strong> 4.7360g</p>
-        <p><strong>Tratamiento:</strong>g</p>
+        <p><strong>Tratamiento:</strong>4.6515g</p>
     </div>
 
     <!-- Botón para abrir el modal con la imagen -->
@@ -546,29 +546,31 @@
     </div>
 
     <div class="space-y-1.5 text-xs sm:text-sm text-slate-600 dark:text-slate-300 border-t border-slate-100 dark:border-slate-700/60 pt-3">
-        <p><strong>Caja 1:</strong></p>        
-        <p><strong>Peso sin muestra:</strong> 19.6818g</p>
-        <p><strong>Peso con muestra:</strong> 21.6978g</p>
-        <p><strong>Humedad:</strong> 21.569g</p>
-        <p><strong>Caja 2</strong></p>
-        <p><strong>Peso sin muestra:</strong> 18.9318g</p>
-        <p><strong>Peso con muestra:</strong> 20.9319g</p>
-        <p><strong>Humedad:</strong>20.805ǵ</p>
+        <p><strong>Cartucho DI:</strong></p>        
+        <p><strong>Peso del cartucho con muestra desengrasada:</strong> 4.5639g</p>
+        <p><strong>Peso del cartucho vacío III:</strong> 2.9196g</p>
+        <p><strong>Peso papel filtro:</strong> 1.7415g</p>
+        <p><strong>Tratamiento:</strong> 2.1660g</p>
+        <p><strong>Cartucho DL:</strong></p>
+        <p><strong>Peso del cartucho con muestra desengrasada:</strong> 4.6515g</p>
+        <p><strong>Peso del cartucho vacío I:</strong> 3.0299g</p>
+        <p><strong>Peso papel filtro:</strong> 1.7473g</p>
+        <p><strong>Tratamiento:</strong> 2.1700g</p>   
     </div>
 
     <!-- Botón para abrir el modal con la imagen -->
     <div class="pt-2">
-                            <button onclick="abrirModalAgave()"class="w-full bg-emerald-700 hover:bg-emerald-800 text-white font-semibold py-2 px-3 rounded-xl text-xs transition flex items-center justify-center gap-2">
+                            <button onclick="abrirModalFC()"class="w-full bg-emerald-700 hover:bg-emerald-800 text-white font-semibold py-2 px-3 rounded-xl text-xs transition flex items-center justify-center gap-2">
                             <i class="fa-solid fa-file-lines"></i> Ver Ficha Completa
         </button>
     </div>
-</div>               
+</div> 
    <!--ELN-->
 <div class="bg-white dark:bg-slate-800 rounded-3xl p-6 border border-slate-200 dark:border-slate-700 shadow-sm space-y-4">
     <!-- Etiquetas superiores -->
     <div class="flex items-center justify-between">
         <span class="text-xs font-bold text-emerald-700 bg-emerald-100 dark:bg-emerald-900/50 dark:text-emerald-300 px-3 py-1 rounded-full uppercase tracking-wider">
-            Extracto Libre de Nitrógeno
+            Extracto Libre de Nitrogeno
         </span>
     </div>
 
@@ -579,25 +581,17 @@
     </div>
 
     <div class="space-y-1.5 text-xs sm:text-sm text-slate-600 dark:text-slate-300 border-t border-slate-100 dark:border-slate-700/60 pt-3">
-        <p><strong>Caja 1:</strong></p>        
-        <p><strong>Peso sin muestra:</strong> 19.6818g</p>
-        <p><strong>Peso con muestra:</strong> 21.6978g</p>
-        <p><strong>Humedad:</strong> 21.569g</p>
-        <p><strong>Caja 2</strong></p>
-        <p><strong>Peso sin muestra:</strong> 18.9318g</p>
-        <p><strong>Peso con muestra:</strong> 20.9319g</p>
-        <p><strong>Humedad:</strong>20.805ǵ</p>
-    </div>
-
-    <!-- Botón para abrir el modal con la imagen -->
-    <div class="pt-2">
-                            <button onclick="abrirModalAgave()"class="w-full bg-emerald-700 hover:bg-emerald-800 text-white font-semibold py-2 px-3 rounded-xl text-xs transition flex items-center justify-center gap-2">
-                            <i class="fa-solid fa-file-lines"></i> Ver Ficha Completa
-        </button>
-    </div>
-</div>
-</section>
-
+            <p><strong>Fórmula:</strong><em>100-(%CEN+%PC+%EE+%FC)=%ELN</em></p>  
+            <div class="bg-slate-50 dark:bg-slate-700/50 p-4 rounded-2xl border border-slate-200 dark:border-slate-600 space-y-1">
+                <strong class="text-emerald-700 dark:text-emerald-400 block mb-1">Resultados AQP:</strong>
+                <ul class="list-disc list-inside space-y-1 text-slate-600 dark:text-slate-300">
+                    <li><strong>x̄ %ELN: 53.0655 </strong></li>
+                </ul>
+            </div>
+            </div> 
+            </div>
+            </div>
+            </section>        
         <!-- TAB 5: COMPARATIVA BROMATOLÓGICA (TABLA INTERACTIVA NRC) -->
         <section id="comparativa" class="tab-panel space-y-8">
             <div class="bg-white dark:bg-slate-800 rounded-3xl p-6 sm:p-8 border border-slate-200 dark:border-slate-700 shadow-sm space-y-6">
@@ -610,8 +604,8 @@
                     <div class="flex items-center gap-2">
                         <span class="text-xs text-slate-500 dark:text-slate-400 font-semibold">Base de Cálculo:</span>
                         <select id="baseToggle" onchange="toggleTableBase()" class="bg-slate-100 dark:bg-slate-700 border border-slate-300 dark:border-slate-600 text-xs text-slate-800 dark:text-white rounded-xl px-3 py-1.5 focus:ring-emerald-500">
-                            <option value="dry">Base Seca </option>
-                            <option value="fresh">Base Húmeda </option>
+                            <option value="dry">Base Seca (100% MS)</option>
+                            <option value="fresh">Base Húmeda (93.6581% HUMEDAD)</option>
                         </select>
                     </div>
                 </div>
@@ -634,7 +628,7 @@
                         <tbody id="bromatologicalTableBody" class="divide-y divide-slate-200 dark:divide-slate-700">
                             <!-- JS dynamic population -->
                         </tbody>
-                    </table>
+                    </table><input type="">
                 </div>
             </div>
         </section>
@@ -984,10 +978,10 @@
                 <strong class="text-emerald-700 dark:text-emerald-400 block mb-1">Resultados AQP:</strong>
                 <ul class="list-disc list-inside space-y-1 text-slate-600 dark:text-slate-300">
                     <li><strong>Cartucho DI:</strong></li>
-                    %EE: 
+                    %EE: 3.1221
                     <li><strong>Cartucho DL:</strong></li>
-                    %EE: 
-                    <li><strong>x̄ %EE: </strong></li>
+                    %EE: 4.5347
+                    <li><strong>x̄ %EE: 3.8284</strong></li>
                 </ul>
             </div>
         </div>
@@ -1000,8 +994,8 @@
         </div>
     </div>
 </div>
-    <!-- FDN / Ventana Emergente de la Ficha Completa con Imagen -->
-<div id="ModalFDN" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 flex items-center justify-center p-4 hidden">
+    <!-- FC/ Ventana Emergente de la Ficha Completa con Imagen -->
+<div id="ModalFC" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 flex items-center justify-center p-4 hidden">
     <div class="bg-white dark:bg-slate-800 rounded-3xl p-6 sm:p-8 max-w-xl w-full max-h-[90vh] overflow-y-auto border border-slate-200 dark:border-slate-700 shadow-2xl space-y-6">
         
         <!-- Cabecera del Modal -->
@@ -1025,22 +1019,22 @@
 
         <!-- Información Completa -->
         <div class="space-y-3 text-xs sm:text-sm text-slate-700 dark:text-slate-300">
-            <p><strong>Fórmula:</strong><em>(Gramos de humedad/Gramos de muestra)(100)=%Humedad</em></p>  
+            <p><strong>Fórmula:</strong><em>(Gramos de fibra/Gramos de muestra)(100)=%FC</em></p>  
             <div class="bg-slate-50 dark:bg-slate-700/50 p-4 rounded-2xl border border-slate-200 dark:border-slate-600 space-y-1">
                 <strong class="text-emerald-700 dark:text-emerald-400 block mb-1">Resultados AQP:</strong>
                 <ul class="list-disc list-inside space-y-1 text-slate-600 dark:text-slate-300">
-                    <li><strong>cartucho IV:</strong></li>
-                    %FDN: 29.1109g
-                    <li><strong>Crisol G4:</strong></li>
-                    %FDN: 23.7853g
-                    <li><strong>x̄ %FDN: 26.4481g</strong></li>
+                    <li><strong>Cartucho III:</strong></li>
+                    %FC: 25.8778
+                    <li><strong>Cartucho:</strong></li>
+                    %FC: 26.0684
+                    <li><strong>x̄ %FC: 25.9731</strong></li>
                 </ul>
             </div>
         </div>
 
         <!-- Botón de Cerrar Modal -->
         <div class="text-right pt-2">
-            <button onclick="cerrarModalFDN()" class="px-5 py-2.5 bg-emerald-700 hover:bg-emerald-800 text-white rounded-xl text-xs sm:text-sm font-medium transition shadow-sm">
+            <button onclick="cerrarModalFC()" class="px-5 py-2.5 bg-emerald-700 hover:bg-emerald-800 text-white rounded-xl text-xs sm:text-sm font-medium transition shadow-sm">
                 Cerrar Ficha
             </button>
         </div>
@@ -1204,14 +1198,14 @@ function abrirModalEE() {
 function cerrarModalEE() {
     document.getElementById('ModalEE').classList.add('hidden');
 }
-// Función para abrir la ventana emergente de la ficha del agave (FDN)
-function abrirModalFDN() {
-    document.getElementById('ModalFDN').classList.remove('hidden');
+// Función para abrir la ventana emergente de la ficha del agave (FC)
+function abrirModalFC() {
+    document.getElementById('ModalFC').classList.remove('hidden');
 }
 
 // Función para cerrar la ventana emergente
-function cerrarModalFDN() {
-    document.getElementById('ModalFDN').classList.add('hidden');
+function cerrarModalFC() {
+    document.getElementById('ModalFC').classList.add('hidden');
 }
 
         function openModal(key) {
@@ -1235,33 +1229,24 @@ function cerrarModalFDN() {
                 ms: 93.6581,     // % Materia Seca experimental real
                 pcVal: 5.3214, pcBase: 'bh',  // Proteína (determinado con humedad -> se convierte)
                 cenVal: 10.7251, cenBase: 'bh',// Cenizas (determinado con humedad -> se convierte)
-                eeVal: 2.0000, eeBase: 'bs',   // Extracto Etéreo (determinado en seco)
-                fcVal: 32.0000, fcBase: 'bs',  // Fibra Cruda (determinado en seco)
-                elnVal: 45.5000, elnBase: 'bh',// ELN por diferencia
+                eeVal: 3.8284, eeBase: 'bs',   // Extracto Etéreo (determinado en seco)
+                fcVal: 25.9731, fcBase: 'bs',  // Fibra Cruda (determinado en seco)
+                elnVal: 53.0655, elnBase: 'bs',// ELN por diferencia
                 ref: "/" 
             },
                         { 
                 name: "Agave Atrovirens", 
-                h: 90.8000,
-                ms: 9.2000,
-                pcVal: 0.2100 , pcBase: 'bh',
-                cenVal: 0.8200, cenBase: 'bh',
-                eeVal: 0.2600, eeBase: 'bh',
-                fcVal: 2.9800, fcBase: 'bh',
-                elnVal: 4.9300, elnBase: 'bh',
+                h: 90.8000,       // % Humedad experimental
+                ms: 9.2000,     // % Materia Seca experimental real
+                pcVal: 0.2100 , pcBase: 'bh',  // Proteína (determinado con humedad -> se convierte)
+                cenVal: 0.8200, cenBase: 'bh',// Cenizas (determinado con humedad -> se convierte)
+                eeVal: 0.2600, eeBase: 'bh',   // Extracto Etéreo (determinado en seco)
+                fcVal: 2.9800, fcBase: 'bh',  // Fibra Cruda (determinado en seco)
+                elnVal: 4.9300, elnBase: 'bh',// ELN por diferencia
                 ref: "Flores" 
             },
-              { 
-                            name: "Ensilado Pencas Maguey ", 
-                h: 75.5000,
-                ms: 24.5000,
-                pcVal: 1.3500 , pcBase: 'bh',
-                cenVal: 2.4000, cenBase: 'bh',
-                eeVal: 0.6200, eeBase: 'bh',
-                fcVal: 6.8300, fcBase: 'bh',
-                elnVal: 13.3000, elnBase: 'bh',
-                ref: "Flores"
- },
+            
+            { name: "Pasto Insurgente (U. brizantha)", h: 75.5000, ms: 24.5000, pcVal: 8.5000, pcBase: 'bh', cenVal: 8.5000, cenBase: 'bh', eeVal: 1.8000, eeBase: 'bs', fcVal: 34.0000, fcBase: 'bs', elnVal: 47.2000, elnBase: 'bh', ref: "Reyes et al. (2023)" },
             { name: "Leucaena (L. leucocephala)", h: 72.0000, ms: 28.0000, pcVal: 22.5000, pcBase: 'bh', cenVal: 9.0000, cenBase: 'bh', eeVal: 2.5000, eeBase: 'bs', fcVal: 22.0000, fcBase: 'bs', elnVal: 44.0000, elnBase: 'bh', ref: "Elizondo-Salazar (2020)" },
             { name: "Estrella de África (C. nlemfuensis)", h: 79.0000, ms: 21.0000, pcVal: 9.5000, pcBase: 'bh', cenVal: 8.8000, cenBase: 'bh', eeVal: 1.6000, eeBase: 'bs', fcVal: 31.5000, fcBase: 'bs', elnVal: 48.6000, elnBase: 'bh', ref: "Shimada (2018)" },
             { name: "Matarratón (G. sepium)", h: 75.0000, ms: 25.0000, pcVal: 21.0000, pcBase: 'bh', cenVal: 10.2000, cenBase: 'bh', eeVal: 2.8000, eeBase: 'bs', fcVal: 20.5000, fcBase: 'bs', elnVal: 45.5000, elnBase: 'bh', ref: "Mendoza et al. (2022)" },
