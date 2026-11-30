@@ -604,8 +604,8 @@
                     <div class="flex items-center gap-2">
                         <span class="text-xs text-slate-500 dark:text-slate-400 font-semibold">Base de Cálculo:</span>
                         <select id="baseToggle" onchange="toggleTableBase()" class="bg-slate-100 dark:bg-slate-700 border border-slate-300 dark:border-slate-600 text-xs text-slate-800 dark:text-white rounded-xl px-3 py-1.5 focus:ring-emerald-500">
-                            <option value="dry">Base Seca (100% MS)</option>
-                            <option value="fresh">Base Húmeda (93.6581% HUMEDAD)</option>
+                            <option value="dry">Base Seca </option>
+                            <option value="fresh">Base Húmeda </option>
                         </select>
                     </div>
                 </div>
@@ -673,64 +673,29 @@
                     <span class="text-xs font-bold text-emerald-600 dark:text-emerald-400 uppercase tracking-wider">Literatura Científica Vigente (2016–2026)</span>
                     <h2 class="text-2xl font-bold text-slate-900 dark:text-white mt-0.5">Fuentes Bibliográficas (APA 7.ª Edición)</h2>
                 </div>
+<!-- Referencia: Flores Menéndez (3.ª ed., Editorial Limusa) -->
+<div class="p-4 bg-slate-50 dark:bg-slate-700/50 rounded-2xl border border-slate-200 dark:border-slate-600 font-serif leading-relaxed flex justify-between items-start gap-4">
+    <div>
+        <p class="font-semibold text-slate-900 dark:text-white">Flores Menéndez, J. A. (1983).</p>
+        <p class="text-slate-600 dark:text-slate-400 italic">Bromatología animal (3.ª ed.).</p>
+        <p class="text-slate-500 dark:text-slate-400">Editorial Limusa. México.</p>
+    </div>
+    <button onclick="copyCitation(this)" data-citation="Flores Menéndez, J. A. (1983). Bromatología animal (3.ª ed.). Editorial Limusa." class="shrink-0 p-2 text-emerald-700 dark:text-emerald-400 hover:bg-emerald-100 rounded-lg transition" title="Copiar cita APA">
+        <i class="fa-regular fa-copy"></i>
+    </button>
+</div>
 
-                <div class="space-y-4 text-xs sm:text-sm text-slate-700 dark:text-slate-300">
-                    <div class="p-4 bg-slate-50 dark:bg-slate-700/50 rounded-2xl border border-slate-200 dark:border-slate-600 font-serif leading-relaxed flex justify-between items-start gap-4">
-                        <div>
-                            <p class="font-semibold text-slate-900 dark:text-white">Mendoza Martínez, G. D., Hernández García, P. A., Plata Pérez, F. X., Martínez García, J. A., Arcos García, J. L. y Lee Rangel, H. A. (2022).</p>
-                            <p class="text-slate-600 dark:text-slate-400 italic">Nutrición animal cuantitativa.</p>
-                            <p class="text-slate-500 dark:text-slate-400">UAM Xochimilco, Editorial CBS. México.</p>
-                        </div>
-                        <button onclick="copyCitation(this)" data-citation="Mendoza Martínez, G. D., et al. (2022). Nutrición animal cuantitativa. UAM Xochimilco." class="shrink-0 p-2 text-emerald-700 dark:text-emerald-400 hover:bg-emerald-100 rounded-lg">
-                            <i class="fa-regular fa-copy"></i>
-                        </button>
-                    </div>
-
-                    <div class="p-4 bg-slate-50 dark:bg-slate-700/50 rounded-2xl border border-slate-200 dark:border-slate-600 font-serif leading-relaxed flex justify-between items-start gap-4">
-                        <div>
-                            <p class="font-semibold text-slate-900 dark:text-white">Elizondo-Salazar, J. A. (2020).</p>
-                            <p class="text-slate-600 dark:text-slate-400 italic">Estimación del suministro de proteína metabolizable en una ración para ganado de leche.</p>
-                            <p class="text-slate-500 dark:text-slate-400">Nutrición Animal Tropical, 14(2), 85-100. DOI: 10.15517/nat.v14i2.44256</p>
-                        </div>
-                        <button onclick="copyCitation(this)" data-citation="Elizondo-Salazar, J. A. (2020). Nutrición Animal Tropical, 14(2), 85-100." class="shrink-0 p-2 text-emerald-700 dark:text-emerald-400 hover:bg-emerald-100 rounded-lg">
-                            <i class="fa-regular fa-copy"></i>
-                        </button>
-                    </div>
-
-                    <div class="p-4 bg-slate-50 dark:bg-slate-700/50 rounded-2xl border border-slate-200 dark:border-slate-600 font-serif leading-relaxed flex justify-between items-start gap-4">
-                        <div>
-                            <p class="font-semibold text-slate-900 dark:text-white">Shimada, A. (2018).</p>
-                            <p class="text-slate-600 dark:text-slate-400 italic">Nutrición animal.</p>
-                            <p class="text-slate-500 dark:text-slate-400">Editorial Trillas. México.</p>
-                        </div>
-                        <button onclick="copyCitation(this)" data-citation="Shimada, A. (2018). Nutrición animal. Editorial Trillas." class="shrink-0 p-2 text-emerald-700 dark:text-emerald-400 hover:bg-emerald-100 rounded-lg">
-                            <i class="fa-regular fa-copy"></i>
-                        </button>
-                    </div>
-
-                    <div class="p-4 bg-slate-50 dark:bg-slate-700/50 rounded-2xl border border-slate-200 dark:border-slate-600 font-serif leading-relaxed flex justify-between items-start gap-4">
-                        <div>
-                            <p class="font-semibold text-slate-900 dark:text-white">Reyes, C., Hepp, C. y Naguil, A. (2023).</p>
-                            <p class="text-slate-600 dark:text-slate-400 italic">Método directo para la medición de materia seca y disponibilidad de forraje en praderas a pastoreo.</p>
-                            <p class="text-slate-500 dark:text-slate-400">Instituto de Investigaciones Agropecuarias (INIA). DOI: 10.13140/RG.2.2.32363.52002</p>
-                        </div>
-                        <button onclick="copyCitation(this)" data-citation="Reyes, C., Hepp, C. y Naguil, A. (2023). INIA Chile." class="shrink-0 p-2 text-emerald-700 dark:text-emerald-400 hover:bg-emerald-100 rounded-lg">
-                            <i class="fa-regular fa-copy"></i>
-                        </button>
-                    </div>
-
-                    <div class="p-4 bg-slate-50 dark:bg-slate-700/50 rounded-2xl border border-slate-200 dark:border-slate-600 font-serif leading-relaxed flex justify-between items-start gap-4">
-                        <div>
-                            <p class="font-semibold text-slate-900 dark:text-white">Weiss, W. P. (2022).</p>
-                            <p class="text-slate-600 dark:text-slate-400 italic">Feed supplements: vitamins.</p>
-                            <p class="text-slate-500 dark:text-slate-400">Encyclopedia of Dairy Sciences (Vol. 1, pp. 548-555). Academic Press.</p>
-                        </div>
-                        <button onclick="copyCitation(this)" data-citation="Weiss, W. P. (2022). Encyclopedia of Dairy Sciences." class="shrink-0 p-2 text-emerald-700 dark:text-emerald-400 hover:bg-emerald-100 rounded-lg">
-                            <i class="fa-regular fa-copy"></i>
-                        </button>
-                    </div>
-                </div>
-            </div>
+<!-- Referencia: Basilio-Trejo et al. (2026) -->
+<div class="p-4 bg-slate-50 dark:bg-slate-700/50 rounded-2xl border border-slate-200 dark:border-slate-600 font-serif leading-relaxed flex justify-between items-start gap-4">
+    <div>
+        <p class="font-semibold text-slate-900 dark:text-white">Basilio-Trejo, Q. F., Quintero-Lira, A., Piloni Martini, J. y López Palestina, C. U. (2026).</p>
+        <p class="text-slate-600 dark:text-slate-400 italic">Caracterización fitoquímica, químico-proximal y minerales de gualumbos (Agave salmiana flor) y su potencial alimentario.</p>
+        <p class="text-slate-500 dark:text-slate-400">Ciencia Latina Revista Científica Multidisciplinar, 10(2), 6786–6801. https://doi.org/10.37811/cl_rcm.v10i2.23700</p>
+    </div>
+    <button onclick="copyCitation(this)" data-citation="Basilio-Trejo, Q. F., Quintero-Lira, A., Piloni Martini, J. y López Palestina, C. U. (2026). Caracterización fitoquímica, químico-proximal y minerales de gualumbos (Agave salmiana flor) y su potencial alimentario. Ciencia Latina Revista Científica Multidisciplinar, 10(2), 6786–6801. https://doi.org/10.37811/cl_rcm.v10i2.23700" class="shrink-0 p-2 text-emerald-700 dark:text-emerald-400 hover:bg-emerald-100 rounded-lg transition" title="Copiar cita APA">
+        <i class="fa-regular fa-copy"></i>
+    </button>
+</div>
         </section>
     </main>
 
@@ -1224,7 +1189,7 @@ function cerrarModalFC() {
                 // Datos experimentales con los porcentajes reales de Humedad y Materia Seca
         const tableDataset = [
             { 
-                name: "Agave salmiana (Equipo 2)", 
+                name: "Agave salmiana (Muestra propia)", 
                 h: 6.3419,       // % Humedad experimental
                 ms: 93.6581,     // % Materia Seca experimental real
                 pcVal: 5.3214, pcBase: 'bh',  // Proteína (determinado con humedad -> se convierte)
@@ -1235,7 +1200,19 @@ function cerrarModalFC() {
                 ref: "/" 
             },
                         { 
-                name: "Agave Atrovirens", 
+                name: "Agave salmiana", 
+                h: 90.1900,       // % Humedad experimental
+                ms: 9.8100,     // % Materia Seca experimental real
+                pcVal: 0.6200 , pcBase: 'bh',  // Proteína (determinado con humedad -> se convierte)
+                cenVal: 0.6900, cenBase: 'bh',// Cenizas (determinado con humedad -> se convierte)
+                eeVal: 1.0500, eeBase: 'bh',   // Extracto Etéreo (determinado en seco)
+                fcVal: 2.2400, fcBase: 'bh',  // Fibra Cruda (determinado en seco)
+                elnVal: 5.2100, elnBase: 'bh',// ELN por diferencia
+                ref: "Basilio-Trejo et al. (2026)" 
+            },
+            
+                        { 
+                name: "Agave atrovirens", 
                 h: 90.8000,       // % Humedad experimental
                 ms: 9.2000,     // % Materia Seca experimental real
                 pcVal: 0.2100 , pcBase: 'bh',  // Proteína (determinado con humedad -> se convierte)
@@ -1243,14 +1220,19 @@ function cerrarModalFC() {
                 eeVal: 0.2600, eeBase: 'bh',   // Extracto Etéreo (determinado en seco)
                 fcVal: 2.9800, fcBase: 'bh',  // Fibra Cruda (determinado en seco)
                 elnVal: 4.9300, elnBase: 'bh',// ELN por diferencia
-                ref: "Flores" 
+                ref: "Flores Menéndez (1983)" 
+            }, 
+                        { 
+                name: "Ensilado de pencas de maguey", 
+                h: 75.5000,       // % Humedad experimental
+                ms: 24.5000,     // % Materia Seca experimental real
+                pcVal: 1.3500 , pcBase: 'bh',  // Proteína (determinado con humedad -> se convierte)
+                cenVal: 2.4000, cenBase: 'bh',// Cenizas (determinado con humedad -> se convierte)
+                eeVal: 0.6200, eeBase: 'bh',   // Extracto Etéreo (determinado en seco)
+                fcVal: 6.8300, fcBase: 'bh',  // Fibra Cruda (determinado en seco)
+                elnVal: 13.3000, elnBase: 'bh',// ELN por diferencia
+                ref: "Flores Menéndez (1983)" 
             },
-            
-            { name: "Pasto Insurgente (U. brizantha)", h: 75.5000, ms: 24.5000, pcVal: 8.5000, pcBase: 'bh', cenVal: 8.5000, cenBase: 'bh', eeVal: 1.8000, eeBase: 'bs', fcVal: 34.0000, fcBase: 'bs', elnVal: 47.2000, elnBase: 'bh', ref: "Reyes et al. (2023)" },
-            { name: "Leucaena (L. leucocephala)", h: 72.0000, ms: 28.0000, pcVal: 22.5000, pcBase: 'bh', cenVal: 9.0000, cenBase: 'bh', eeVal: 2.5000, eeBase: 'bs', fcVal: 22.0000, fcBase: 'bs', elnVal: 44.0000, elnBase: 'bh', ref: "Elizondo-Salazar (2020)" },
-            { name: "Estrella de África (C. nlemfuensis)", h: 79.0000, ms: 21.0000, pcVal: 9.5000, pcBase: 'bh', cenVal: 8.8000, cenBase: 'bh', eeVal: 1.6000, eeBase: 'bs', fcVal: 31.5000, fcBase: 'bs', elnVal: 48.6000, elnBase: 'bh', ref: "Shimada (2018)" },
-            { name: "Matarratón (G. sepium)", h: 75.0000, ms: 25.0000, pcVal: 21.0000, pcBase: 'bh', cenVal: 10.2000, cenBase: 'bh', eeVal: 2.8000, eeBase: 'bs', fcVal: 20.5000, fcBase: 'bs', elnVal: 45.5000, elnBase: 'bh', ref: "Mendoza et al. (2022)" },
-            
         ];
 
         function populateTable(isDry = true) {
